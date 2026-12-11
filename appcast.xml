@@ -3,6 +3,23 @@
     <channel>
         <title>Guidy</title>
         <item>
+            <title>0.1.11</title>
+            <pubDate>Thu, 10 Dec 2026 22:26:12 -0600</pubDate>
+            <link>https://github.com/sabbivikas/guidy-releases</link>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.1.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/sabbivikas/guidy-releases/main/Guidy-0.1.11.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/sabbivikas/guidy-releases/releases/download/v0.1.11/Guidy-0.1.11.dmg" length="14358243" type="application/octet-stream" sparkle:edSignature="T7StjVRyyozKM6hELiWovzCGmfUvZngP5P8gwlDS/w+Q15Ov8LMZT/F/Pi0IV6XUVegZ9Z+hBY5+VqRVW1+oCw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/sabbivikas/guidy-releases/releases/download/v0.1.11/Guidy17-16.delta" sparkle:deltaFrom="16" length="534274" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YVuvM/9qeN9JyT5Xk9+br39C4/h6yXkpW4zWks0HkGIR6NVU7aqzvXPjGd2rYZVi/OwDzMcszLrrLisqftQGAg=="/>
+                <enclosure url="https://github.com/sabbivikas/guidy-releases/releases/download/v0.1.11/Guidy17-15.delta" sparkle:deltaFrom="15" length="552626" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sX6/mVazyr/ejB2/QUVrBh3SxjvPncN0uqbFWnKZDzmzaY1y2S1Bhzn8Jnl+Th1SirORV4cbc5JSMRyHuaBPBw=="/>
+                <enclosure url="https://github.com/sabbivikas/guidy-releases/releases/download/v0.1.11/Guidy17-14.delta" sparkle:deltaFrom="14" length="562614" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="i899mceHg7N7rvBx+CExqzDkBjxeZM0Gfyw3LfJcIIA26qVEtxuwrkkWg2uOls6hXDbUb49OWmlrReeft5/bAg=="/>
+                <enclosure url="https://github.com/sabbivikas/guidy-releases/releases/download/v0.1.11/Guidy17-13.delta" sparkle:deltaFrom="13" length="586998" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iOv5WcM9Ti5HDv4kkFjFKAc/ez0WjjoiiefNzHXIv9ZAHLApy6p+W4Zx7wTCdhYQQ+pr8Lrzac+q2P/dTfjNCg=="/>
+                <enclosure url="https://github.com/sabbivikas/guidy-releases/releases/download/v0.1.11/Guidy17-12.delta" sparkle:deltaFrom="12" length="927098" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MR2PGsXv9pmmE+du4aLARhlSgV+X2Y/OL7skjtwyDeBenVYZSkF7BgXfWgSOWfNzdo+H3SGqQaEm8QLEO+quCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1.10</title>
             <pubDate>Thu, 10 Dec 2026 22:04:29 -0600</pubDate>
             <link>https://github.com/sabbivikas/guidy-releases</link>
@@ -34,23 +51,6 @@
                 <enclosure url="https://github.com/sabbivikas/guidy-releases/releases/download/v0.1.9/Guidy15-12.delta" sparkle:deltaFrom="12" length="907102" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="a9OxSo83DTUxzJatYM+6KJMtpApyEunHIe6hbtvb36k9uuDACySuzPYGSUk8PPZLZl3RK/whzb62SXuxWnh7Bg=="/>
                 <enclosure url="https://github.com/sabbivikas/guidy-releases/releases/download/v0.1.9/Guidy15-10.delta" sparkle:deltaFrom="10" length="940326" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SL+CdHelb8X2/fzp2dEPIAjS6GImTvawm+bz8izm+SpOsZtDacOp6Wv1GeUoqZdOxONaWXUoj17FTlSCVZjABg=="/>
                 <enclosure url="https://github.com/sabbivikas/guidy-releases/releases/download/v0.1.9/Guidy15-9.delta" sparkle:deltaFrom="9" length="1143262" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="EQfoKxGSep2EfvS6g7hX6X87rxdjCBD8YQmWK2axieSsvJCGMS6Iyumucri950z9DXM50sDSjgc76al6X4JPCQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.1.8</title>
-            <pubDate>Thu, 10 Dec 2026 21:42:40 -0600</pubDate>
-            <link>https://github.com/sabbivikas/guidy-releases</link>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/sabbivikas/guidy-releases/main/Guidy-0.1.8.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/sabbivikas/guidy-releases/releases/download/v0.1.8/Guidy-0.1.8.dmg" length="14349947" type="application/octet-stream" sparkle:edSignature="DAWzS8phjQ6z5iIAiXTxmeFFf+MnJBHE9QgoAHrREUCV4tNC3M6vusRYagWHaUhCjF3K3yemiS87tzwwehdmBA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/sabbivikas/guidy-releases/releases/download/v0.1.8/Guidy14-13.delta" sparkle:deltaFrom="13" length="390266" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DPv8GhU9YFOszcncLxp0yvpCwcokS9GXiSjXV2PHGjISwJs/nyQzMrNDHGqGZwTPoWUpdb5zDs5KUgo5HZtvAw=="/>
-                <enclosure url="https://github.com/sabbivikas/guidy-releases/releases/download/v0.1.8/Guidy14-12.delta" sparkle:deltaFrom="12" length="907378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zbAVIN3AYULxrpDsyGvIUO1ZLS8bMvu6t6sh+2wsHlIpHyn73eUlS33blnJeijO+xytYykXJqoWjn3vpMFOEDQ=="/>
-                <enclosure url="https://github.com/sabbivikas/guidy-releases/releases/download/v0.1.8/Guidy14-10.delta" sparkle:deltaFrom="10" length="937310" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/ULXDHFeblnFoH2hR/LsUr47HDd6zptKZqxSZBdZtqeWKDbSWr1ppqUEWid3yzwpTjDFQHGGnzeYzKHl7VFECA=="/>
-                <enclosure url="https://github.com/sabbivikas/guidy-releases/releases/download/v0.1.8/Guidy14-9.delta" sparkle:deltaFrom="9" length="1143238" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="r38LVnbBGzWvrYiY0CnU6iS2wq5okkhYDzxhaKnyFSSAuxx5Ih8OTdOurMWu/shE2IYWb5JFG9NofjmjC1j7Ag=="/>
-                <enclosure url="https://github.com/sabbivikas/guidy-releases/releases/download/v0.1.8/Guidy14-8.delta" sparkle:deltaFrom="8" length="1283370" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HQeymb6vh+UtpT82Y6hGUdu9hXbEQLqHii0vqMc14wjFyuSAZ0oT3bFwd+nxQXfwMPPUKsBYpVAtmuzjDU3BAg=="/>
             </sparkle:deltas>
         </item>
     </channel>
